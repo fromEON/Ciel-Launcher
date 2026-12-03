@@ -1,6 +1,6 @@
 <resources>
-    <string name="app_name">Victoria Launcher</string>
-    <string name="accessibility_description">Yn gadael i\'r ystum llithro i lawr agor y cysgod hysbysu. Nid yw Victoria Launcher yn darllen nac yn gweithredu ar gynnwys sgrin.</string>
+    <string name="app_name">Ciel Launcher</string>
+    <string name="accessibility_description">Yn gadael i\'r ystum llithro i lawr agor y cysgod hysbysu. Nid yw Ciel Launcher yn darllen nac yn gweithredu ar gynnwys sgrin.</string>
 
     <!-- Shared actions -->
     <string name="action_back">Yn ôl</string>
