@@ -1,4 +1,4 @@
-# Victoria Launcher
+# Ceil Launcher
 
 An open source alternative to [Niagara Launcher](https://niagaralauncher.app) — a
 minimal, list-based Android home screen.
