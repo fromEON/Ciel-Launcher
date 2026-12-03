@@ -333,7 +333,7 @@ class Prefs(private val context: Context) {
         }
         val json = JSONObject()
             .put("format", EXPORT_FORMAT)
-            .put("app", "Victoria Launcher")
+            .put("app", "Ciel Launcher")
             .put("values", values)
             .toString(2)
         return ExportResult(json, omittedPrivateSpace)
