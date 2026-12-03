@@ -69,7 +69,7 @@
     <string name="toast_enable_accessibility_lock">Enable Ciel Launcher in Settings → Accessibility to lock the screen</string>
 
     <!-- Settings -->
-    <string name="settings_title">Victoria settings</string>
+    <string name="settings_title">Ciel settings</string>
     <string name="settings_section_home">Home screen</string>
     <string name="settings_section_app_list">App list</string>
     <string name="settings_section_gestures">Gestures</string>
@@ -198,7 +198,7 @@
     <string name="settings_icon_side">Icon side</string>
     <string name="settings_shade_gesture">Swipe down for notifications</string>
     <string name="settings_shade_ready">Ready — pull down on the home screen</string>
-    <string name="settings_shade_not_ready">Pull down on the home screen. If nothing happens, enable Victoria Launcher under Accessibility — and if that switch is greyed out, allow restricted settings from App info first.</string>
+    <string name="settings_shade_not_ready">Pull down on the home screen. If nothing happens, enable Ciel Launcher under Accessibility — and if that switch is greyed out, allow restricted settings from App info first.</string>
     <string name="settings_enable">Enable</string>
     <string name="settings_app_info">App info</string>
     <string name="settings_now_playing_show">Show Now Playing widget</string>
@@ -338,7 +338,7 @@
     <string name="icon_picker_no_matches">No icons match “%1$s”.</string>
 
     <!-- Welcome -->
-    <string name="welcome_title">Welcome to Victoria</string>
+    <string name="welcome_title">Welcome to Ciel</string>
     <string name="welcome_favorites">Long-press the wallpaper to add favorites, a widget, or open settings.</string>
     <string name="welcome_widget">Swipe in from either edge of the screen for all your apps, and slide along the A-Z strip to jump to a letter.</string>
     <string name="welcome_layout">Edit layout lets you move things around and set the spacing.</string>
