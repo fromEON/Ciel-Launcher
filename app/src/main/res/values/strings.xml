@@ -16,7 +16,7 @@
     <string name="action_edit_icon_and_name">Edit icon &amp; name</string>
     <string name="action_move_to_folder">Move to folder…</string>
     <string name="action_change_icon">Change icon…</string>
-    <string name="action_open_settings">Victoria Launcher settings</string>
+    <string name="action_open_settings">Ciel Launcher settings</string>
     <string name="action_remove_shortcut">Remove shortcut</string>
 
     <!-- Home screen -->
@@ -65,8 +65,8 @@
     <string name="applist_search">Search apps</string>
 
     <!-- Toasts -->
-    <string name="toast_enable_accessibility_shade">Enable Victoria Launcher in Settings → Accessibility to open notifications</string>
-    <string name="toast_enable_accessibility_lock">Enable Victoria Launcher in Settings → Accessibility to lock the screen</string>
+    <string name="toast_enable_accessibility_shade">Enable Ciel Launcher in Settings → Accessibility to open notifications</string>
+    <string name="toast_enable_accessibility_lock">Enable Ciel Launcher in Settings → Accessibility to lock the screen</string>
 
     <!-- Settings -->
     <string name="settings_title">Victoria settings</string>
@@ -153,7 +153,7 @@
     <string name="settings_ripple_reset">Reset ripple to defaults</string>
     <string name="settings_double_tap_lock">Double-tap to lock screen</string>
     <string name="settings_double_tap_lock_detail">Tap the A-Z strip twice</string>
-    <string name="settings_lock_needs_accessibility">Needs Victoria Launcher enabled under Accessibility. If that switch is greyed out, open App info and allow restricted settings from the ⋮ menu first.</string>
+    <string name="settings_lock_needs_accessibility">Needs Ciel Launcher enabled under Accessibility. If that switch is greyed out, open App info and allow restricted settings from the ⋮ menu first.</string>
     <string name="settings_az_visibility">Show A-Z on the home screen</string>
     <string name="settings_az_clear_widgets">Keep the letters clear of widgets</string>
     <string name="settings_az_clear_widgets_detail">The A-Z strip\'s automatic range stays between the widgets above and below your favorites</string>
